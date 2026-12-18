@@ -129,3 +129,10 @@ footer strong { color: var(--accent); }
 
 .card-links { margin-top: auto; display: flex; gap: 16px; flex-wrap: wrap; }
 .card-links .card-link { margin-top: 0; }
+
+.card-note {
+  margin-top: auto;
+  padding-top: 12px;
+  font-size: 0.85rem;
+  font-style: italic;
+}
